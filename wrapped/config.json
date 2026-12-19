@@ -1,0 +1,14 @@
+{
+  "login": "Zanathmar",
+  "displayName": "Izzan",
+  "tagline": "Full-stack builder in Jakarta. TypeScript, Dart, PHP, Python.",
+  "year": null,
+  "career": [
+    { "name": "UniMatch", "role": "FastAPI + MongoDB scholarship matching platform", "period": "2026" },
+    { "name": "Tower", "role": "Next.js frontend, Komdigi frontend", "period": "2026" },
+    { "name": "Twenty CRM and Frappe", "role": "CRM and ERP, local dev", "period": "2026" },
+    { "name": "Flutter apps", "role": "ticketin, Agentda, Raimu attendance", "period": "2025 to 2026" },
+    { "name": "Laravel apps", "role": "CuanKu expense tracker, payroll, e-library", "period": "2025" },
+    { "name": "38 public repos", "role": "Started on GitHub in 2024", "period": "2024 to now" }
+  ]
+}
